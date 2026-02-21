@@ -1,0 +1,36 @@
+# dependencies
+node_modules/
+
+# production build
+dist/
+build/
+
+# local env files
+.env
+.env.*
+!.env.example
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# cache
+.cache/
+.eslintcache
+
+# coverage
+coverage/
+
+# optional - ignore README if you don't want it
+README.md
